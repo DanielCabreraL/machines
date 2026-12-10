@@ -67,7 +67,7 @@ Each document showcases:
 | Spectra | Linux | Easy | `Web Enumeration`, `Virtual Hosting`, `Information Leakage (wp-config.php.save)`, `Gaining Administrator Access to the WordPress Dashboard`, `Modifying an Existing Akismet Plugin to Obtain RCE`, `Python Reverse Shell`, `Information Leakage (passwd file)`, `Abusing Sudoers Privilege (/sbin/initctl) [Privilege Escalation]` | 2026-11-24 | [View →](./machines/easy/spectra.md/)
 | Apocalyst | Linux | Medium | `Wordpress Enumeration`, `Image Stego Challenge - Steghide`, `Information Leakage - User Enumeration`, `WordPress Exploitation - Theme Editor [RCE]`, `Abusing misconfigured permissions [Privilege Escalation]` | 2026-12-9 | [View →](./machines/medium/apocalyst.md/)
 | Bolt | Linux | Medium | `Information Leakage`, `Subdomain Enumeration`, `SSTI (Server Side Template Injection)`, `Abusing PassBolt`, `Abusing GPG` | 2026-12-9 | [View →](./machines/medium/bolt.md/)
-
+| Chaos | Linux | Medium | `Password Guessing`, `Abusing e-mail service (claws-mail)`, `Crypto Challenge (Decrypt Secret Message - AES Encrypted)`, `LaTeX Injection (RCE)`, `Bypassing rbash (Restricted Bash)`, `Extracting Credentials from Firefox Profile` | 2026-12-10 | [View →](./machines/medium/chaos.md/)
 
 > *All machines are retired from Hack The Box and are used for educational and portfolio purposes only.*
 
