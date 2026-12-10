@@ -86,7 +86,7 @@ Each document showcases:
 | **Offensive Python** | Hack4u Academy | ✅ Certified | [Verify →](https://hack4u.io/certificate/4806-1915-1773-0256) |
 | **Cybersecurity Basics** | Ekoparty Hackademy | ✅ Certified |
 | **Offensive Security and Red Teaming** | Ekoparty Hackademy | ✅ Certified |
-| **Hacking Web** | Hack4u Academy | 🔄 In Progress |
+| **Hacking Web** | Hack4u Academy | ✅ Certified  | [Verify →](https://hack4u.io/certificate/7608-1242-2332-6880) |
 
 ---
 
