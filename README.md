@@ -69,6 +69,7 @@ Each document showcases:
 | Bolt | Linux | Medium | `Information Leakage`, `Subdomain Enumeration`, `SSTI (Server Side Template Injection)`, `Abusing PassBolt`, `Abusing GPG` | 2026-12-9 | [View →](./machines/medium/bolt.md/)
 | Chaos | Linux | Medium | `Password Guessing`, `Abusing e-mail service (claws-mail)`, `Crypto Challenge (Decrypt Secret Message - AES Encrypted)`, `LaTeX Injection (RCE)`, `Bypassing rbash (Restricted Bash)`, `Extracting Credentials from Firefox Profile` | 2026-12-10 | [View →](./machines/medium/chaos.md/)
 | Devzat | Linux | Medium | `Fuzzing Directory .git (GIT Project Recomposition)`, `Web Injection (RCE)`, `Abusing InfluxDB (CVE-2019-20933)`, `Abusing Devzat Chat /file command (Privilege Escalation)` | 2026-12-11 | [View →](./machines/medium/devzat.md/)
+| Flustered | Linux | Medium | `Abusing Squid Proxy`, `Abusing GlusterFS`, `Information Leakage`, `Server Side Template Injection (SSTI)[RCE]`, `Abusing Azure Storage` | 2026-12-11 | [View →](./machines/medium/flustered.md/)
 
 > *All machines are retired from Hack The Box and are used for educational and portfolio purposes only.*
 
