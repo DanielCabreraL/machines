@@ -71,6 +71,7 @@ Each document showcases:
 | Devzat | Linux | Medium | `Fuzzing Directory .git (GIT Project Recomposition)`, `Web Injection (RCE)`, `Abusing InfluxDB (CVE-2019-20933)`, `Abusing Devzat Chat /file command (Privilege Escalation)` | 2026-12-11 | [View →](./machines/medium/devzat.md/)
 | Flustered | Linux | Medium | `Abusing Squid Proxy`, `Abusing GlusterFS`, `Information Leakage`, `Server Side Template Injection (SSTI)[RCE]`, `Abusing Azure Storage` | 2026-12-11 | [View →](./machines/medium/flustered.md/)
 | Hawk | Linux | Medium | `OpenSSL Cipher Brute Force and Decryption`, `Drupal Enumeration/Exploitation`, `H2 Database Exploitation` | 2026-12-14 | [View →](./machines/medium/hawk.md/)
+| Instant | Linux | Medium | `APK Analysis (apktool)`, `Information Leakage`, `API Enumeration (Swagger)`, `Directory Traversal + File Read (id_rsa)`, `Abusing SolarPutty Session Backup File (Brute Force) [Privilege Escalation]` | 2026-12-15 | [View →](./machines/medium/instant.md/)
 
 > *All machines are retired from Hack The Box and are used for educational and portfolio purposes only.*
 
